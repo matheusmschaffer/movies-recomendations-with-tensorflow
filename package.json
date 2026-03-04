@@ -1,0 +1,31 @@
+{
+    "name": "movies-recomendations-with-ml",
+    "version": "1.0.0",
+    "description": "An e-commerce recommendation system with TensorFlow.js",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "concurrently \"browser-sync -w . --server --files 'index.html, data/*.json, js/*.js' --port 3000\" \"node server/index.js\"",
+        "import": "node scripts/importCsv.js",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "generate-users": "node scripts/generateUsers.js"
+    },
+    "keywords": [
+        "movies",
+        "tensorflow",
+        "recommendation",
+        "javascript"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "browser-sync": "^3.0.4",
+        "concurrently": "^9.2.1"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "csv-parse": "^5.5.3",
+        "express": "^4.18.2",
+        "pg": "^8.11.3"
+    }
+}
